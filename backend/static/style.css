@@ -1,7 +1,7 @@
 /* General Styles */
 body {
     font-family: 'Poppins', sans-serif;
-    background-color: #f4f4f9;
+    background-color: #EEAECA;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,14 +9,18 @@ body {
     color: #333;
 }
 
+
 .container {
-    background: #fff;
+    background: #9CAAF0;
     padding: 2rem 1.5rem;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     text-align: center;
     width: 90%;
     max-width: 400px;
+}
+.container p{
+    color: #fff;
 }
 
 h1 {

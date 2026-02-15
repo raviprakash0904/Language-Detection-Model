@@ -9,10 +9,13 @@ from flask_cors import CORS
 app = Flask(__name__, static_folder='static', template_folder='templates')
 CORS(app)  # Enable CORS for API access (like from JS)
 
-# Paths
-PROJECT_ROOT = r"C:\Users\aksha\OneDrive\Desktop\Language Translation Project"
+# Paths (Cross-platform)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_ROOT = os.path.abspath(os.path.join(BASE_DIR, ".."))
+
 model_path = os.path.join(PROJECT_ROOT, "model", "model.pkl")
 vectorizer_path = os.path.join(PROJECT_ROOT, "model", "cv.pkl")
+
 
 # Load Model & Vectorizer
 try:
